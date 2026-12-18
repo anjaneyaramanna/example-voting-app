@@ -1,0 +1,7 @@
+{
+  "manifestVersion": "1.0.0",
+  "services": {
+    "orders": "1.0.0"
+  },
+  "requiredConfig": ["ORDERS_TIMEOUT"]
+}
