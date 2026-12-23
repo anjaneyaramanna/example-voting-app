@@ -1,5 +1,5 @@
 {
-  "manifestVersion": "2.0.0",
+  "manifestVersion": "2.1.4",
   "environment": "UAT",
   "cluster": "uat-demo",
   "simulated": true,
@@ -7,9 +7,18 @@
     "config-probe": "2.0.0",
     "audit-helper": "2.0.0",
     "release-provider": "2.0.0",
-    "release-consumer": "2.0.0"
+    "release-consumer": "2.1.0"
   },
   "requiredConfig": [
     "READINESS_MODE"
+  ],
+  "dependencies": {
+    "release-consumer": {
+      "provider": "release-provider",
+      "requiredCapability": "provider-v2"
+    }
+  },
+  "rolloutOrder": [
+    "release-consumer"
   ]
 }
