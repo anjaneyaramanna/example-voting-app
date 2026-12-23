@@ -1,0 +1,10 @@
+{
+  "manifestVersion": "1.0.0",
+  "environment": "UAT",
+  "cluster": "uat-demo",
+  "simulated": true,
+  "services": {
+    "config-probe": "1.0.0"
+  },
+  "requiredConfig": ["READINESS_MODE"]
+}
