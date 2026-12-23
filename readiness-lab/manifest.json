@@ -1,0 +1,45 @@
+﻿{
+    "manifestVersion":  "1.1.0",
+    "environment":  "UAT",
+    "cluster":  "uat-demo",
+    "simulated":  true,
+    "services":  {
+                     "greeting-api":  "1.0.0",
+                     "repository-lookup":  "1.0.0",
+                     "job-scheduler":  "1.0.0"
+                 },
+    "requiredConfig":  [
+                           "JOB_SCHEDULER_CONFIG_REVISION",
+                           "GITHUB_BASE_URL"
+                       ],
+    "serviceSources":  {
+                           "greeting-api":  {
+                                                "repository":  "anjaneyaramanna/gs-rest-service",
+                                                "revision":  "b61c9cfce5c5c6d897f0510e2b345d96b13a1a3f",
+                                                "artifactVersion":  "1.0.0",
+                                                "buildPath":  "complete/pom.xml"
+                                            },
+                           "repository-lookup":  {
+                                                     "repository":  "anjaneyaramanna/gs-consuming-rest",
+                                                     "revision":  "42fc5c9119788b3b3b6f9d124028078385d6750e",
+                                                     "artifactVersion":  "1.0.0",
+                                                     "buildPath":  "complete/pom.xml"
+                                                 },
+                           "job-scheduler":  {
+                                                 "repository":  "anjaneyaramanna/gs-scheduling-tasks",
+                                                 "revision":  "98b06defb0fb4278734674b83688adb351109032",
+                                                 "artifactVersion":  "1.0.0",
+                                                 "buildPath":  "build.gradle",
+                                                 "config":  {
+                                                                "repository":  "anjaneyaramanna/springlearning-spring-cloud-config-git",
+                                                                "revision":  "b82e4c7af29c68ad7e99118065ba31b9e34df54b",
+                                                                "path":  "readiness-lab/uat/job-scheduler.yml",
+                                                                "envVar":  "SPRING_CONFIG_ADDITIONAL_LOCATION"
+                                                            }
+                                             }
+                       },
+    "unchangedInventory":  [
+                               "anjaneyaramanna/gs-actuator-service",
+                               "anjaneyaramanna/gs-validating-form-input"
+                           ]
+}
