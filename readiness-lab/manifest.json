@@ -1,12 +1,12 @@
 {
-  "manifestVersion": "2.0.0",
+  "manifestVersion": "2.1.7",
   "environment": "UAT",
   "cluster": "uat-demo",
   "simulated": true,
   "services": {
     "config-probe": "2.0.0",
-    "audit-helper": "2.0.0",
-    "release-provider": "2.0.0",
+    "audit-helper": "2.1.0",
+    "release-provider": "2.1.0",
     "release-consumer": "2.0.0"
   },
   "requiredConfig": [

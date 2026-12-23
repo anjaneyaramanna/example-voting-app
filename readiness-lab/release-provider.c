@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    puts("provider-v1");
+    puts("provider-v1-readiness-trace");
     return 0;
 }
