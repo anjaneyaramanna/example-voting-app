@@ -1,12 +1,12 @@
 ﻿{
-    "manifestVersion":  "1.1.0",
+    "manifestVersion":  "1.2.0",
     "environment":  "UAT",
     "cluster":  "uat-demo",
     "simulated":  true,
     "services":  {
-                     "greeting-api":  "1.0.0",
-                     "repository-lookup":  "1.0.0",
-                     "job-scheduler":  "1.0.0"
+                     "greeting-api":  "1.1.0",
+                     "repository-lookup":  "1.1.0",
+                     "job-scheduler":  "1.0.1"
                  },
     "requiredConfig":  [
                            "JOB_SCHEDULER_CONFIG_REVISION",
@@ -15,14 +15,14 @@
     "serviceSources":  {
                            "greeting-api":  {
                                                 "repository":  "anjaneyaramanna/gs-rest-service",
-                                                "revision":  "b61c9cfce5c5c6d897f0510e2b345d96b13a1a3f",
-                                                "artifactVersion":  "1.0.0",
+                                                "revision":  "c4b7e845eb5cb24f321573007d270bac7a4dc654",
+                                                "artifactVersion":  "1.1.0",
                                                 "buildPath":  "complete/pom.xml"
                                             },
                            "repository-lookup":  {
                                                      "repository":  "anjaneyaramanna/gs-consuming-rest",
-                                                     "revision":  "42fc5c9119788b3b3b6f9d124028078385d6750e",
-                                                     "artifactVersion":  "1.0.0",
+                                                     "revision":  "781237c31db291e271aef13045adc8b371d70d34",
+                                                     "artifactVersion":  "1.1.0",
                                                      "buildPath":  "complete/pom.xml"
                                                  },
                            "job-scheduler":  {
@@ -32,7 +32,7 @@
                                                  "buildPath":  "build.gradle",
                                                  "config":  {
                                                                 "repository":  "anjaneyaramanna/springlearning-spring-cloud-config-git",
-                                                                "revision":  "b82e4c7af29c68ad7e99118065ba31b9e34df54b",
+                                                                "revision":  "1c2dd41fc9eb5066143aa740142d2928639c3f92",
                                                                 "path":  "readiness-lab/uat/job-scheduler.yml",
                                                                 "envVar":  "SPRING_CONFIG_ADDITIONAL_LOCATION"
                                                             }
