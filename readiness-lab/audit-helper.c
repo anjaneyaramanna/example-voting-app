@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    puts("audit-v2");
+    puts("audit-v2: readiness trace enabled");
     return 0;
 }
