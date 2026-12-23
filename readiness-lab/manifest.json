@@ -1,15 +1,21 @@
 {
-  "manifestVersion": "2.0.0",
+  "manifestVersion": "2.1.6",
   "environment": "UAT",
   "cluster": "uat-demo",
   "simulated": true,
   "services": {
-    "config-probe": "2.0.0",
+    "config-probe": "2.1.0",
     "audit-helper": "2.0.0",
     "release-provider": "2.0.0",
     "release-consumer": "2.0.0"
   },
   "requiredConfig": [
-    "READINESS_MODE"
-  ]
+    "READINESS_MODE",
+    "READINESS_FALLBACK_LABEL"
+  ],
+  "configurationSource": {
+    "repository": "anjaneyaramanna/springlearning-spring-cloud-config-git",
+    "revision": "aaea07561cb5261de150eadff13a04bab0f7d9be",
+    "path": "readiness-lab/uat/config-probe.yml"
+  }
 }

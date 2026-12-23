@@ -1,3 +1,4 @@
 {
-  "READINESS_MODE": "fallback"
+  "READINESS_MODE": "fallback",
+  "READINESS_FALLBACK_LABEL": "configured-uat-fallback"
 }
