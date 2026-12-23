@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    puts("audit-v2");
+    puts("audit-v1");
     return 0;
 }
