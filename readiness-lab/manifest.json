@@ -1,10 +1,15 @@
 {
-  "manifestVersion": "1.0.0",
+  "manifestVersion": "2.0.0",
   "environment": "UAT",
   "cluster": "uat-demo",
   "simulated": true,
   "services": {
-    "config-probe": "1.0.0"
+    "config-probe": "2.0.0",
+    "audit-helper": "2.0.0",
+    "release-provider": "2.0.0",
+    "release-consumer": "2.0.0"
   },
-  "requiredConfig": ["READINESS_MODE"]
+  "requiredConfig": [
+    "READINESS_MODE"
+  ]
 }
